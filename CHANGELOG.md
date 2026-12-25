@@ -4,6 +4,10 @@
 
 ## English
 
+### v1.2.115 — Market prices
+
+- Updated HR/WSS estimates from market data collected on **2026-12-25** (Vilnius time).
+
 ### v1.2.114 — Market prices
 
 - Updated HR/WSS estimates from market data collected on **2026-12-18** (Vilnius time).
@@ -420,6 +424,10 @@ Price dates change only when the price data itself is updated. Documentation-onl
 ---
 
 ## Lietuviškai
+
+### v1.2.115 — Kainų atnaujinimas
+
+- HR/WSS įverčiai atnaujinti pagal **2026-12-25** surinktus rinkos duomenis (Lietuvos laiku).
 
 ### v1.2.114 — Kainų atnaujinimas
 
