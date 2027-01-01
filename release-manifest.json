@@ -1,13 +1,13 @@
 {
-  "version": "1.2.115",
-  "executableLines": 10733,
+  "version": "1.2.116",
+  "executableLines": 10673,
   "aliases": 124,
   "formulas": 1357,
   "formulaReferences": 18180,
   "renderedFormulaTokens": 2820,
-  "nativeAliasRules": 9245,
-  "bytes": 4134699,
-  "sha256": "9786ac0bec018ea43a8f1a88bdac7cead60d0fc4bdcb349e533a008f9b6e3c55",
+  "nativeAliasRules": 9185,
+  "bytes": 4096052,
+  "sha256": "e02859535acd3c9d4a694e8e72f9335e5637fec2b2bd97afe91cf75c27739587",
   "equivalentRules": true,
   "name": "Melindaa",
   "filterFile": "Melindaa.filter",
@@ -18,9 +18,9 @@
   "generatorIncluded": false,
   "engine": "melindaa-original",
   "marketRefresh": {
-    "date": "2026-12-25",
-    "fetchedAt": "2026-12-25T17:07:02.580Z",
+    "date": "2027-01-01",
+    "fetchedAt": "2027-01-01T17:58:17.129Z",
     "generatorVersion": "1.2.109",
-    "baselineQuotes": 273
+    "baselineQuotes": 266
   }
 }
